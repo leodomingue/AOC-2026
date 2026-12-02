@@ -1,8 +1,15 @@
-inputs/
+# Inputs de AoC
+*-real-input.txt
+*-example.txt
+
+# C++
 *.exe
-*.out
 *.o
 
-.vscode
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
 
-*-real-input.txt
+# Editor
+.vscode/
