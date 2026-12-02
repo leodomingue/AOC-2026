@@ -4,3 +4,5 @@ inputs/
 *.o
 
 .vscode
+
+*-real-input.txt
