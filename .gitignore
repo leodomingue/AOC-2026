@@ -1,1 +1,6 @@
 inputs/
+*.exe
+*.out
+*.o
+
+.vscode
