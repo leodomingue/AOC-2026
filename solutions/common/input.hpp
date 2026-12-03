@@ -22,9 +22,8 @@ inline std::vector<std::string> read_lines(const std::string& path) {
         if (!line.empty() && line.back() == '\r') {
             line.pop_back();
         }
-        if (!line.empty()) {
-            lines.push_back(line);
-        }
+        lines.push_back(line);
+
     }
 
     return lines;
